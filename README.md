@@ -1,1 +1,1 @@
-# MOUSE-CONTROL-USING-HAND-GESTURES
+# Mouse-Control-using-Hand-Gestures
